@@ -1,0 +1,9 @@
+tensorflow>=2.15
+datasets
+huggingface_hub
+av
+numpy
+pandas
+matplotlib
+pydot
+jupyter
