@@ -2,7 +2,7 @@
 
 An imitation-learning policy that looks through two cameras, reads the arm's current joint angles, and predicts the next joint command for a pick-and-place task. It's trained on human teleoperation demos from the [`lerobot/svla_so100_pickplace`](https://huggingface.co/datasets/lerobot/svla_so100_pickplace) dataset.
 
-This is groundwork for the vision-based control phase of my own [6-DOF robotic arm](https://github.com/chumpal1/6dof-robotic-arm) build.
+This is groundwork for the vision-based control phase of my own [6-DOF robotic arm](https://github.com/chumpal1/desktop-robotic-arm) build.
 
 ## Inputs → output
 
